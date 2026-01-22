@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rana Fathima | Personal Blog</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          backgroundImage: {
+            'hero': "url('https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1600&q=80')",
+            'family': "url('./fam.png')",
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="text-gray-800">
+
+<!-- NAVBAR -->
+<nav class="fixed w-full backdrop-blur-md bg-black/50 text-white z-50 shadow-lg">
+  <div class="max-w-7xl mx-auto flex justify-between items-center px-6 py-4">
+    <h1 class="text-2xl font-extrabold tracking-wide">Rana<span class="text-teal-400">.</span></h1>
+    <ul class="hidden md:flex items-center gap-8 text-sm uppercase tracking-wide">
+      <li><a href="#home" class="hover:text-teal-400 transition">Home</a></li>
+      <li><a href="#about" class="hover:text-teal-400 transition">About</a></li>
+      <li><a href="#travel" class="hover:text-teal-400 transition">Travel</a></li>
+      <li><a href="#dreams" class="hover:text-teal-400 transition">Dreams</a></li>
+      <li><a href="#career" class="hover:text-teal-400 transition">Career</a></li>
+    </ul>
+    <button id="menuBtn" class="md:hidden text-2xl">☰</button>
+  </div>
+  <!-- Mobile Menu -->
+  <div id="mobileMenu" class="hidden md:hidden bg-black/80 backdrop-blur-sm text-center">
+    <a href="#home" class="block py-3 border-b border-white/10">Home</a>
+    <a href="#about" class="block py-3 border-b border-white/10">About</a>
+    <a href="#travel" class="block py-3 border-b border-white/10">Travel</a>
+    <a href="#dreams" class="block py-3 border-b border-white/10">Dreams</a>
+    <a href="#career" class="block py-3">Career</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="min-h-screen bg-hero bg-cover bg-center flex items-center justify-center">
+  <div class="bg-black/60 text-white p-10 rounded-xl text-center max-w-xl">
+    <h2 class="text-4xl font-bold mb-4">Hi, I’m Rana Fathima</h2>
+    <p class="text-lg">A personal space where I share my life, family, travels, dreams, and journey into full-stack development.</p>
+    <p class="text-teal-400 font-semibold mt-2">I wish to travel the world! 🌍</p>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="py-20 px-6 bg-gray-100">
+  <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center">
+
+    <!-- TEXT CONTENT -->
+    <div class="space-y-6">
+      <h2 class="text-3xl font-bold text-teal-600">About Me</h2>
+<p>
+  I am <strong>Rana Fathima</strong>, from
+  <strong>Kolavelloore, Kannur, Kerala, India</strong>.
+  I was born on <strong>06 August 2004</strong> and am currently
+  <strong>21 years old</strong>.
+</p>
+
+<p>
+  I began my schooling at <strong>Sirajul Huda, Nadapuram</strong>
+  (KG to 2nd grade), and completed my secondary education from
+  <strong>MES Public School, Panoor Kaivelikkal</strong>
+  (3rd to 10th grade).
+</p>
+
+<p>
+  After school, I pursued a <strong>5-year integrated Islamic and academic
+  program (Sharia)</strong> at <strong>Markaz Knowledge City</strong>.
+  This integrated course included <strong>Plus One, Plus Two, and a
+  Bachelor’s degree in Sociology</strong>. During my time at Markaz,
+  I was academically known by the name <strong>El Waritha</strong>,
+  which was given to me as part of the institution’s tradition.
+</p>
+
+<p>
+  In addition to my formal education, I have completed
+  <strong>Secretarial Practice</strong>, with training in
+  <strong>typing and translation in Arabic and English</strong>.
+</p>
+
+<p>
+  Currently, I am learning <strong>Full-Stack Development</strong> at
+  <strong>Zaitoon, Kannur</strong>, where I am building strong skills
+  in frontend and backend technologies. I am passionate about combining
+  creativity with technology and aspire to grow as a skilled and thoughtful
+  professional in the tech field.
+</p>
+
+<p>
+  I come from a supportive family—my parents <strong>Ismail</strong> and
+  <strong>Sameera</strong>, my elder sisters
+  <strong>Khadeeja Riya</strong> and <strong>Amna Mariyam</strong>, and my
+  younger brother <strong>Muhammed Ismail</strong>—whose encouragement
+  continues to motivate my personal and professional growth.
+</p>
+
+    </div>
+
+    <!-- IMAGE -->
+    <div class="flex justify-center">
+      <img
+        src="me.png"
+        alt="Rana Fathima"
+        class="w-80 h-90 object-cover rounded-2xl shadow-xl"
+      />
+    </div>
+
+  </div>
+</section>
+<section class="relative h-[70vh] w-full flex items-center justify-center px-6 overflow-hidden">
+
+  <!-- background image -->
+  <img
+    src="fam.png"
+    class="absolute inset-0 w-full h-full object-cover"
+    alt="Family background"
+  />
+
+  <!-- overlay -->
+  <div class="absolute inset-0 bg-black/60"></div>
+
+  <!-- content -->
+  <div class="relative bg-black/50 text-white p-8 rounded-xl max-w-3xl">
+    <h2 class="text-3xl font-bold mb-4">My Family & Background</h2>
+    <p>
+      My family shaped my values and strength. Their support motivates me to grow
+      personally and professionally.
+    </p>
+  </div>
+
+</section>
+
+
+
+
+
+<!-- TRAVEL -->
+<section id="travel" class="py-20 px-6 bg-gray-50">
+  <div class="max-w-6xl mx-auto">
+    <h2 class="text-3xl font-bold mb-10 text-teal-600">Travel Diaries</h2>
+    <div class="grid md:grid-cols-3 gap-8">
+      <!-- Qatar -->
+      <div class="rounded-xl overflow-hidden shadow-lg bg-white">
+        <img src="https://i.pinimg.com/736x/fe/04/1d/fe041da18360a729eec75dd91d5cb80d.jpg" alt="Qatar" class="h-80 w-full object-cover">
+        <div class="p-5">
+          <h3 class="text-xl font-bold mb-2">Qatar</h3>
+          <p>Doha skyline, museums, and modern architecture.</p>
+        </div>
+      </div>
+      <!-- UAE -->
+      <div class="rounded-xl overflow-hidden shadow-lg bg-white">
+        <img src="https://i.pinimg.com/736x/e2/bd/c4/e2bdc42df1f9e1a423dea04294e44992.jpg" alt="UAE" class="h-80 w-full object-cover">
+        <div class="p-5">
+          <h3 class="text-xl font-bold mb-2">UAE</h3>
+          <p>Dubai landmarks, Burj Khalifa, and vibrant city life.</p>
+        </div>
+      </div>
+      <!-- Saudi Arabia -->
+      <div class="rounded-xl overflow-hidden shadow-lg bg-white">
+        <img src="https://i.pinimg.com/736x/34/7d/b2/347db2e3a7ba7eaf67fed5672539783c.jpg" alt="Saudi Arabia" class="h-80 w-full object-cover">
+        <div class="p-5">
+          <h3 class="text-xl font-bold mb-2">Saudi Arabia</h3>
+          <p>Deserts, ancient heritage, and cultural depth.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DREAM DESTINATIONS -->
+<section id="dreams" class="py-20 px-6 bg-gradient-to-r from-slate-200 to-slate-100">
+  <div class="max-w-6xl mx-auto">
+    <h2 class="text-3xl font-bold mb-10 text-teal-600">Dream Destinations</h2>
+
+    <div class="grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
+
+      <!-- Switzerland -->
+      <div class="rounded-xl overflow-hidden shadow-lg bg-white">
+        <img src="https://i.pinimg.com/736x/08/3d/27/083d270b5f6e371cc89b00082b8d702e.jpg"
+             alt="Switzerland"
+             class="h-60 w-full object-cover">
+        <div class="p-4">
+          <h3 class="font-bold">Switzerland</h3>
+          <p class="text-sm">Peaceful mountains and scenic beauty.</p>
+        </div>
+      </div>
+
+      <!-- Turkey -->
+      <div class="rounded-xl overflow-hidden shadow-lg bg-white">
+        <img src="https://i.pinimg.com/1200x/8c/1d/9f/8c1d9f1d5f95be59204c800ffd9df2f9.jpg"
+             alt="Turkey"
+             class="h-60 w-full object-cover">
+        <div class="p-4">
+          <h3 class="font-bold">Turkey</h3>
+          <p class="text-sm">Rich history and beautiful architecture.</p>
+        </div>
+      </div>
+
+      <!-- Malaysia -->
+      <div class="rounded-xl overflow-hidden shadow-lg bg-white">
+        <img src="https://i.pinimg.com/1200x/0f/bb/67/0fbb679163d82901b3454517d502e7a6.jpg"
+             alt="Malaysia"
+             class="h-60 w-full object-cover">
+        <div class="p-4">
+          <h3 class="font-bold">Malaysia</h3>
+          <p class="text-sm">Modern cities with cultural diversity.</p>
+        </div>
+      </div>
+
+      <!-- Japan -->
+      <div class="rounded-xl overflow-hidden shadow-lg bg-white">
+        <img src="https://i.pinimg.com/736x/1e/a1/c7/1ea1c719f737d67470d4a7011e1f9c5f.jpg"
+             alt="Japan"
+             class="h-60 w-full object-cover">
+        <div class="p-4">
+          <h3 class="font-bold">Japan</h3>
+          <p class="text-sm">Technology, design, and creativity.</p>
+        </div>
+      </div>
+
+      <!-- China (UPDATED IMAGE) -->
+      <div class="rounded-xl overflow-hidden shadow-lg bg-white">
+        <img src="https://i.pinimg.com/1200x/0b/f4/36/0bf436bc9f907806492c581ac301d3af.jpg"
+             alt="China"
+             class="h-60 w-full object-cover">
+        <div class="p-4">
+          <h3 class="font-bold">China</h3>
+          <p class="text-sm">Ancient culture with powerful modern growth.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+   <!-- Career & Dream Job Section -->
+<section class="bg-gradient-to-b from-gray-100 to-gray-200 py-16">
+  <div class="max-w-7xl mx-auto px-6">
+
+    <!-- Heading -->
+    <div class="text-center mb-12">
+      <h2 class="text-4xl font-extrabold text-teal-600 mb-4">
+        Career & Dream Job
+      </h2>
+      <div class="w-24 h-1 bg-teal-500 mx-auto rounded-full"></div>
+    </div>
+
+    <!-- Description -->
+    <p class="text-gray-700 text-lg max-w-3xl mx-auto text-center mb-14 leading-relaxed">
+      My dream job is to work as an artist — blending creativity with technology.
+      I love frontend design, visual editing, drawing, coloring, and creative
+      expression. I aim to build interfaces that feel artistic, meaningful,
+      and emotionally engaging.
+    </p>
+
+    <!-- Projects Grid -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
+
+      <!-- Card -->
+      <div class="group relative rounded-2xl overflow-hidden shadow-xl bg-white">
+        <img src="zy.png" class="w-full h-60 object-cover transition-transform duration-500 group-hover:scale-110">
+        <div class="absolute inset-0 bg-black/60 flex items-center justify-center opacity-0 group-hover:opacity-100 transition">
+          <h3 class="text-white text-xl font-semibold">
+            Projects – Week 1
+          </h3>
+        </div>
+      </div>
+
+      <div class="group relative rounded-2xl overflow-hidden shadow-xl bg-white">
+        <img src="zait.png" class="w-full h-60 object-cover transition-transform duration-500 group-hover:scale-110">
+        <div class="absolute inset-0 bg-black/60 flex items-center justify-center opacity-0 group-hover:opacity-100 transition">
+          <h3 class="text-white text-xl font-semibold">
+            Projects – Week 1
+          </h3>
+        </div>
+      </div>
+
+      <div class="group relative rounded-2xl overflow-hidden shadow-xl bg-white">
+        <img src="rest.png" class="w-full h-60 object-cover transition-transform duration-500 group-hover:scale-110">
+        <div class="absolute inset-0 bg-black/60 flex items-center justify-center opacity-0 group-hover:opacity-100 transition">
+          <h3 class="text-white text-xl font-semibold">
+            Projects – Week 1
+          </h3>
+        </div>
+      </div>
+
+      <div class="group relative rounded-2xl overflow-hidden shadow-xl bg-white">
+        <img src="portfolio.png" class="w-full h-60 object-cover transition-transform duration-500 group-hover:scale-110">
+        <div class="absolute inset-0 bg-black/60 flex items-center justify-center opacity-0 group-hover:opacity-100 transition">
+          <h3 class="text-white text-xl font-semibold">
+            Projects – Week 2
+          </h3>
+        </div>
+      </div>
+
+      <div class="group relative rounded-2xl overflow-hidden shadow-xl bg-white">
+        <img src="gradechecker.png" class="w-full h-60 object-cover transition-transform duration-500 group-hover:scale-110">
+        <div class="absolute inset-0 bg-black/60 flex items-center justify-center opacity-0 group-hover:opacity-100 transition">
+          <h3 class="text-white text-xl font-semibold">
+            Projects – Week 3
+          </h3>
+        </div>
+      </div>
+
+      <div class="group relative rounded-2xl overflow-hidden shadow-xl bg-white">
+        <img src="switchcase.png" class="w-full h-60 object-cover transition-transform duration-500 group-hover:scale-110">
+        <div class="absolute inset-0 bg-black/60 flex items-center justify-center opacity-0 group-hover:opacity-100 transition">
+          <h3 class="text-white text-xl font-semibold">
+            Projects – Week 4
+          </h3>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-black text-gray-300 text-center py-6">
+  <p class="text-sm">
+    © 2026 Rana Fathima | Built with Tailwind & JavaScript
+  </p>
+</footer>
+
+
+<!-- BASIC JS -->
+<script>
+  const menuBtn = document.getElementById('menuBtn');
+  const mobileMenu = document.getElementById('mobileMenu');
+  menuBtn.addEventListener('click', () => {
+    mobileMenu.classList.toggle('hidden');
+  });
+</script>
+
+</body>
+</html>
